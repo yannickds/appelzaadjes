@@ -8,6 +8,8 @@ permalink: /en/
 translation_url: /
 ---
 
+Stories and rituals for what moves us and what we lose.
+
 # Appelzaadjes
 
 Apple seeds are full of implicit order, full of longing to unfold.
