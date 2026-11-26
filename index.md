@@ -7,6 +7,8 @@ lang: nl
 translation_url: /en/
 ---
 
+Verhalen en rituelen voor wat ons raakt en wat we verliezen.
+
 # Appelzaadjes
 
 Appelzaadjes zitten vol impliciete orde, vol verlangen zich te ontvouwen.
